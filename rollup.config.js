@@ -1,8 +1,8 @@
 import babel from "rollup-plugin-babel";
 import resolve from "@rollup/plugin-node-resolve";
-const reactive = require( "./makeBabelPlugin" );
+import { makeBabelPlugin as reactive } from "./makeBabelPlugin.js";
 
-module.exports = {
+export default {
 	input: "./example/test.jsx",
 	output: {
 		file: "./example/test.js",

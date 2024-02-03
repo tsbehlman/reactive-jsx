@@ -1,4 +1,4 @@
-module.exports = function makeBabelPlugin( {
+export function makeBabelPlugin( {
     builtins = [],
     customAttributes = {},
     ...rest
